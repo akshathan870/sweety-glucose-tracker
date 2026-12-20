@@ -48,3 +48,5 @@ See the `screenshots/` folder.
 - Automated backend tests and React Testing Library tests
 - Pagination, charts, Docker compose
 - Rate limiting, refresh tokens, httpOnly cookies
+
+- Screenshots are in the screenshots/ folder.
